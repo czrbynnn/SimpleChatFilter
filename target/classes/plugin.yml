@@ -1,0 +1,6 @@
+name: SimpleChatFilter
+version: '1.0'
+main: plugins.simpleChatFilter.SimpleChatFilter
+api-version: '1.21'
+authors: [ czrbyn ]
+description: Xenon Cannon Jar.
